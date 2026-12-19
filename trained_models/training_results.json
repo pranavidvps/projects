@@ -1,0 +1,16 @@
+{
+    "RandomForest": {
+        "validation_accuracy": 0.9983059682043263,
+        "training_time_seconds": 62.43606781959534
+    },
+    "SVM": {
+        "validation_accuracy": 0.9992181391712275,
+        "training_time_seconds": 26.50662922859192
+    },
+    "MLP": {
+        "validation_accuracy": 0.9993484493093563,
+        "training_time_seconds": 81.02044749259949
+    },
+    "best_model": "MLP",
+    "test_accuracy": 0.99895751889497
+}

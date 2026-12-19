@@ -1,0 +1,3 @@
+model,average_label_distance,minimum_label_distance,maximum_label_distance
+No_BN,2.892273725,2.642088,3.4249303
+Original_BN,2.66719045,2.0310984,4.175911

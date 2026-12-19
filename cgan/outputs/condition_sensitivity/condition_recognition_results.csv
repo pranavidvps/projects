@@ -1,0 +1,11 @@
+model,letter,hand_type,recognition_accuracy,prediction_distribution
+Original_BN,C,0,1.0,{'C': 500}
+Original_BN,I,0,0.626,"{'C': 187, 'I': 313}"
+Original_BN,K,1,0.0,"{'A': 371, 'Q': 129}"
+Original_BN,T,1,1.0,{'T': 500}
+Original_BN,U,0,0.0,{'C': 500}
+No_BN,C,0,0.0,{'L': 500}
+No_BN,I,0,0.026,"{'I': 13, 'U': 487}"
+No_BN,K,1,1.0,{'K': 500}
+No_BN,T,1,0.0,"{'D': 223, 'E': 259, 'Q': 18}"
+No_BN,U,0,1.0,{'U': 500}

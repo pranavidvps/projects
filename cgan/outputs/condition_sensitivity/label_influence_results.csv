@@ -1,0 +1,9 @@
+model,hand_group,letter_a,letter_b,mean_same_noise_distance,median_same_noise_distance
+Original_BN,Left_only,C,I,2.3197303,2.3214927
+Original_BN,Left_only,C,U,2.1420221,2.1433222
+Original_BN,Left_only,I,U,2.0310984,2.031107
+Original_BN,Both_hands,K,T,4.175911,4.174973
+No_BN,Left_only,C,I,2.642088,2.6398835
+No_BN,Left_only,C,U,3.4249303,3.4227066
+No_BN,Left_only,I,U,2.731744,2.7319999
+No_BN,Both_hands,K,T,2.7703326,2.7702415

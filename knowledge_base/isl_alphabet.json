@@ -1,0 +1,1590 @@
+{
+    "A": {
+        "letter": "A",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm). Second hand fingers: thumb is extended, index is slightly curved / half-bent, middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 175.5,
+                "thumb_ip": 165.1,
+                "index_mcp": 94.1,
+                "index_pip": 118.5,
+                "middle_mcp": 92.8,
+                "middle_pip": 95.6,
+                "ring_mcp": 86.8,
+                "ring_pip": 100.3,
+                "pinky_mcp": 66.1,
+                "pinky_pip": 125.3
+            },
+            "distances": {
+                "thumb_index": 0.177,
+                "thumb_middle": 0.219,
+                "index_middle": 0.047,
+                "middle_ring": 0.047,
+                "ring_pinky": 0.04
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 172.9,
+                "thumb_ip": 173.5,
+                "index_mcp": 93.3,
+                "index_pip": 140.4,
+                "middle_mcp": 87.6,
+                "middle_pip": 110.6,
+                "ring_mcp": 82.0,
+                "ring_pip": 112.3,
+                "pinky_mcp": 86.5,
+                "pinky_pip": 114.8
+            },
+            "distances": {
+                "thumb_index": 0.151,
+                "thumb_middle": 0.194,
+                "index_middle": 0.048,
+                "middle_ring": 0.049,
+                "ring_pinky": 0.039
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.048,
+            "index_to_index_dist": 0.284
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "B": {
+        "letter": "B",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Thumb tip and index fingertip are pinched/touching closely. Second hand fingers: thumb is extended, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 164.1,
+                "thumb_ip": 164.3,
+                "index_mcp": 107.2,
+                "index_pip": 151.5,
+                "middle_mcp": 102.2,
+                "middle_pip": 149.0,
+                "ring_mcp": 96.5,
+                "ring_pip": 150.9,
+                "pinky_mcp": 112.4,
+                "pinky_pip": 150.5
+            },
+            "distances": {
+                "thumb_index": 0.063,
+                "thumb_middle": 0.06,
+                "index_middle": 0.015,
+                "middle_ring": 0.011,
+                "ring_pinky": 0.028
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 166.1,
+                "thumb_ip": 160.0,
+                "index_mcp": 103.7,
+                "index_pip": 148.3,
+                "middle_mcp": 100.1,
+                "middle_pip": 146.7,
+                "ring_mcp": 96.2,
+                "ring_pip": 146.8,
+                "pinky_mcp": 113.0,
+                "pinky_pip": 146.9
+            },
+            "distances": {
+                "thumb_index": 0.061,
+                "thumb_middle": 0.063,
+                "index_middle": 0.01,
+                "middle_ring": 0.014,
+                "ring_pinky": 0.028
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.03,
+            "index_to_index_dist": 0.035
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "C": {
+        "letter": "C",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 167.3,
+                "thumb_ip": 172.8,
+                "index_mcp": 135.2,
+                "index_pip": 151.4,
+                "middle_mcp": 104.9,
+                "middle_pip": 117.8,
+                "ring_mcp": 104.7,
+                "ring_pip": 106.7,
+                "pinky_mcp": 111.6,
+                "pinky_pip": 107.9
+            },
+            "distances": {
+                "thumb_index": 0.226,
+                "thumb_middle": 0.204,
+                "index_middle": 0.269,
+                "middle_ring": 0.05,
+                "ring_pinky": 0.042
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "D": {
+        "letter": "D",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is bent/tucked, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 166.8,
+                "thumb_ip": 167.0,
+                "index_mcp": 155.9,
+                "index_pip": 162.8,
+                "middle_mcp": 105.6,
+                "middle_pip": 116.4,
+                "ring_mcp": 102.1,
+                "ring_pip": 109.6,
+                "pinky_mcp": 107.8,
+                "pinky_pip": 108.6
+            },
+            "distances": {
+                "thumb_index": 0.226,
+                "thumb_middle": 0.131,
+                "index_middle": 0.281,
+                "middle_ring": 0.045,
+                "ring_pinky": 0.036
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 166.3,
+                "thumb_ip": 142.9,
+                "index_mcp": 176.6,
+                "index_pip": 176.9,
+                "middle_mcp": 113.8,
+                "middle_pip": 135.2,
+                "ring_mcp": 105.8,
+                "ring_pip": 119.4,
+                "pinky_mcp": 112.2,
+                "pinky_pip": 109.8
+            },
+            "distances": {
+                "thumb_index": 0.302,
+                "thumb_middle": 0.075,
+                "index_middle": 0.35,
+                "middle_ring": 0.069,
+                "ring_pinky": 0.037
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.08,
+            "index_to_index_dist": 0.023
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "E": {
+        "letter": "E",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 158.7,
+                "thumb_ip": 164.8,
+                "index_mcp": 148.6,
+                "index_pip": 159.8,
+                "middle_mcp": 107.4,
+                "middle_pip": 119.0,
+                "ring_mcp": 99.4,
+                "ring_pip": 117.3,
+                "pinky_mcp": 104.2,
+                "pinky_pip": 118.6
+            },
+            "distances": {
+                "thumb_index": 0.186,
+                "thumb_middle": 0.103,
+                "index_middle": 0.207,
+                "middle_ring": 0.042,
+                "ring_pinky": 0.019
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 161.0,
+                "thumb_ip": 170.8,
+                "index_mcp": 163.4,
+                "index_pip": 171.7,
+                "middle_mcp": 98.4,
+                "middle_pip": 111.6,
+                "ring_mcp": 87.6,
+                "ring_pip": 112.0,
+                "pinky_mcp": 94.2,
+                "pinky_pip": 110.5
+            },
+            "distances": {
+                "thumb_index": 0.196,
+                "thumb_middle": 0.108,
+                "index_middle": 0.22,
+                "middle_ring": 0.048,
+                "ring_pinky": 0.038
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.072,
+            "index_to_index_dist": 0.122
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "F": {
+        "letter": "F",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is curled (folded into palm), and pinky is curled (folded into palm). Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 148.7,
+                "thumb_ip": 164.0,
+                "index_mcp": 168.0,
+                "index_pip": 173.6,
+                "middle_mcp": 173.4,
+                "middle_pip": 176.8,
+                "ring_mcp": 39.5,
+                "ring_pip": 153.2,
+                "pinky_mcp": 58.4,
+                "pinky_pip": 146.6
+            },
+            "distances": {
+                "thumb_index": 0.154,
+                "thumb_middle": 0.185,
+                "index_middle": 0.097,
+                "middle_ring": 0.23,
+                "ring_pinky": 0.052
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 142.3,
+                "thumb_ip": 163.0,
+                "index_mcp": 176.3,
+                "index_pip": 177.4,
+                "middle_mcp": 175.9,
+                "middle_pip": 175.6,
+                "ring_mcp": 48.1,
+                "ring_pip": 145.5,
+                "pinky_mcp": 52.1,
+                "pinky_pip": 143.2
+            },
+            "distances": {
+                "thumb_index": 0.2,
+                "thumb_middle": 0.206,
+                "index_middle": 0.086,
+                "middle_ring": 0.272,
+                "ring_pinky": 0.046
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.177,
+            "index_to_index_dist": 0.182
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "G": {
+        "letter": "G",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is curled (folded into palm), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm). Second hand fingers: thumb is extended, index is curled (folded into palm), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 142.2,
+                "thumb_ip": 153.0,
+                "index_mcp": 83.7,
+                "index_pip": 118.7,
+                "middle_mcp": 62.7,
+                "middle_pip": 128.2,
+                "ring_mcp": 57.0,
+                "ring_pip": 136.4,
+                "pinky_mcp": 52.8,
+                "pinky_pip": 142.3
+            },
+            "distances": {
+                "thumb_index": 0.104,
+                "thumb_middle": 0.102,
+                "index_middle": 0.058,
+                "middle_ring": 0.062,
+                "ring_pinky": 0.054
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "curled (folded into palm)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 152.8,
+                "thumb_ip": 154.3,
+                "index_mcp": 85.3,
+                "index_pip": 123.9,
+                "middle_mcp": 64.5,
+                "middle_pip": 130.5,
+                "ring_mcp": 52.7,
+                "ring_pip": 143.1,
+                "pinky_mcp": 61.1,
+                "pinky_pip": 144.7
+            },
+            "distances": {
+                "thumb_index": 0.11,
+                "thumb_middle": 0.126,
+                "index_middle": 0.06,
+                "middle_ring": 0.06,
+                "ring_pinky": 0.052
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "curled (folded into palm)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.402,
+            "index_to_index_dist": 0.26
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "H": {
+        "letter": "H",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight). Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 163.6,
+                "thumb_ip": 167.4,
+                "index_mcp": 174.7,
+                "index_pip": 177.4,
+                "middle_mcp": 173.9,
+                "middle_pip": 177.0,
+                "ring_mcp": 175.4,
+                "ring_pip": 175.4,
+                "pinky_mcp": 172.9,
+                "pinky_pip": 175.3
+            },
+            "distances": {
+                "thumb_index": 0.212,
+                "thumb_middle": 0.263,
+                "index_middle": 0.064,
+                "middle_ring": 0.064,
+                "ring_pinky": 0.083
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 168.4,
+                "thumb_ip": 170.6,
+                "index_mcp": 175.3,
+                "index_pip": 175.8,
+                "middle_mcp": 175.7,
+                "middle_pip": 176.6,
+                "ring_mcp": 177.5,
+                "ring_pip": 176.5,
+                "pinky_mcp": 175.3,
+                "pinky_pip": 177.1
+            },
+            "distances": {
+                "thumb_index": 0.192,
+                "thumb_middle": 0.252,
+                "index_middle": 0.063,
+                "middle_ring": 0.069,
+                "ring_pinky": 0.078
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.292,
+            "index_to_index_dist": 0.14
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "I": {
+        "letter": "I",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 165.5,
+                "thumb_ip": 147.4,
+                "index_mcp": 176.2,
+                "index_pip": 175.2,
+                "middle_mcp": 81.6,
+                "middle_pip": 137.3,
+                "ring_mcp": 81.6,
+                "ring_pip": 131.5,
+                "pinky_mcp": 86.9,
+                "pinky_pip": 131.6
+            },
+            "distances": {
+                "thumb_index": 0.271,
+                "thumb_middle": 0.105,
+                "index_middle": 0.347,
+                "middle_ring": 0.054,
+                "ring_pinky": 0.041
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "J": {
+        "letter": "J",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is bent/tucked, index is extended (straight), middle is extended (straight), ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 144.7,
+                "thumb_ip": 128.4,
+                "index_mcp": 165.4,
+                "index_pip": 168.7,
+                "middle_mcp": 155.3,
+                "middle_pip": 148.6,
+                "ring_mcp": 141.0,
+                "ring_pip": 132.6,
+                "pinky_mcp": 147.5,
+                "pinky_pip": 138.5
+            },
+            "distances": {
+                "thumb_index": 0.152,
+                "thumb_middle": 0.048,
+                "index_middle": 0.154,
+                "middle_ring": 0.045,
+                "ring_pinky": 0.037
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 174.0,
+                "thumb_ip": 160.4,
+                "index_mcp": 176.5,
+                "index_pip": 174.9,
+                "middle_mcp": 47.0,
+                "middle_pip": 151.7,
+                "ring_mcp": 26.2,
+                "ring_pip": 157.9,
+                "pinky_mcp": 23.7,
+                "pinky_pip": 165.1
+            },
+            "distances": {
+                "thumb_index": 0.298,
+                "thumb_middle": 0.344,
+                "index_middle": 0.281,
+                "middle_ring": 0.082,
+                "ring_pinky": 0.067
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.111,
+            "index_to_index_dist": 0.348
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "K": {
+        "letter": "K",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm). Second hand fingers: thumb is bent/tucked, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 162.7,
+                "thumb_ip": 156.3,
+                "index_mcp": 139.2,
+                "index_pip": 152.4,
+                "middle_mcp": 92.6,
+                "middle_pip": 113.7,
+                "ring_mcp": 70.7,
+                "ring_pip": 123.0,
+                "pinky_mcp": 72.7,
+                "pinky_pip": 120.9
+            },
+            "distances": {
+                "thumb_index": 0.083,
+                "thumb_middle": 0.092,
+                "index_middle": 0.135,
+                "middle_ring": 0.044,
+                "ring_pinky": 0.032
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 166.5,
+                "thumb_ip": 128.1,
+                "index_mcp": 175.9,
+                "index_pip": 175.5,
+                "middle_mcp": 102.3,
+                "middle_pip": 129.7,
+                "ring_mcp": 96.7,
+                "ring_pip": 124.8,
+                "pinky_mcp": 101.0,
+                "pinky_pip": 122.2
+            },
+            "distances": {
+                "thumb_index": 0.281,
+                "thumb_middle": 0.061,
+                "index_middle": 0.31,
+                "middle_ring": 0.05,
+                "ring_pinky": 0.031
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.169,
+            "index_to_index_dist": 0.172
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "L": {
+        "letter": "L",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is extended (straight), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 168.3,
+                "thumb_ip": 163.4,
+                "index_mcp": 173.2,
+                "index_pip": 176.0,
+                "middle_mcp": 60.0,
+                "middle_pip": 137.0,
+                "ring_mcp": 74.8,
+                "ring_pip": 107.6,
+                "pinky_mcp": 70.0,
+                "pinky_pip": 132.0
+            },
+            "distances": {
+                "thumb_index": 0.404,
+                "thumb_middle": 0.27,
+                "index_middle": 0.35,
+                "middle_ring": 0.062,
+                "ring_pinky": 0.048
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "M": {
+        "letter": "M",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is bent/tucked, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 117.3,
+                "thumb_ip": 142.0,
+                "index_mcp": 176.2,
+                "index_pip": 178.1,
+                "middle_mcp": 171.3,
+                "middle_pip": 177.4,
+                "ring_mcp": 170.5,
+                "ring_pip": 174.0,
+                "pinky_mcp": 125.3,
+                "pinky_pip": 167.7
+            },
+            "distances": {
+                "thumb_index": 0.325,
+                "thumb_middle": 0.339,
+                "index_middle": 0.084,
+                "middle_ring": 0.09,
+                "ring_pinky": 0.279
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 174.0,
+                "thumb_ip": 165.0,
+                "index_mcp": 175.6,
+                "index_pip": 176.5,
+                "middle_mcp": 177.1,
+                "middle_pip": 177.8,
+                "ring_mcp": 177.7,
+                "ring_pip": 177.7,
+                "pinky_mcp": 175.4,
+                "pinky_pip": 177.8
+            },
+            "distances": {
+                "thumb_index": 0.261,
+                "thumb_middle": 0.325,
+                "index_middle": 0.064,
+                "middle_ring": 0.052,
+                "ring_pinky": 0.081
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.554,
+            "index_to_index_dist": 0.306
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "N": {
+        "letter": "N",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight). Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 167.2,
+                "thumb_ip": 176.0,
+                "index_mcp": 170.6,
+                "index_pip": 174.6,
+                "middle_mcp": 173.1,
+                "middle_pip": 174.4,
+                "ring_mcp": 176.7,
+                "ring_pip": 176.0,
+                "pinky_mcp": 173.6,
+                "pinky_pip": 174.9
+            },
+            "distances": {
+                "thumb_index": 0.227,
+                "thumb_middle": 0.32,
+                "index_middle": 0.076,
+                "middle_ring": 0.078,
+                "ring_pinky": 0.09
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 158.4,
+                "thumb_ip": 158.7,
+                "index_mcp": 175.8,
+                "index_pip": 174.2,
+                "middle_mcp": 173.0,
+                "middle_pip": 176.2,
+                "ring_mcp": 70.3,
+                "ring_pip": 145.3,
+                "pinky_mcp": 81.0,
+                "pinky_pip": 139.0
+            },
+            "distances": {
+                "thumb_index": 0.207,
+                "thumb_middle": 0.233,
+                "index_middle": 0.093,
+                "middle_ring": 0.304,
+                "ring_pinky": 0.06
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.439,
+            "index_to_index_dist": 0.325
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "O": {
+        "letter": "O",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Thumb tip and index fingertip are pinched/touching closely.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 166.3,
+                "thumb_ip": 155.2,
+                "index_mcp": 118.1,
+                "index_pip": 154.2,
+                "middle_mcp": 109.7,
+                "middle_pip": 153.0,
+                "ring_mcp": 107.9,
+                "ring_pip": 153.7,
+                "pinky_mcp": 125.9,
+                "pinky_pip": 154.3
+            },
+            "distances": {
+                "thumb_index": 0.055,
+                "thumb_middle": 0.057,
+                "index_middle": 0.017,
+                "middle_ring": 0.013,
+                "ring_pinky": 0.02
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "P": {
+        "letter": "P",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 164.1,
+                "thumb_ip": 167.8,
+                "index_mcp": 173.2,
+                "index_pip": 173.7,
+                "middle_mcp": 95.8,
+                "middle_pip": 130.1,
+                "ring_mcp": 93.0,
+                "ring_pip": 123.9,
+                "pinky_mcp": 95.3,
+                "pinky_pip": 123.1
+            },
+            "distances": {
+                "thumb_index": 0.119,
+                "thumb_middle": 0.119,
+                "index_middle": 0.229,
+                "middle_ring": 0.043,
+                "ring_pinky": 0.025
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 167.8,
+                "thumb_ip": 159.7,
+                "index_mcp": 175.4,
+                "index_pip": 176.5,
+                "middle_mcp": 99.0,
+                "middle_pip": 119.6,
+                "ring_mcp": 95.1,
+                "ring_pip": 115.0,
+                "pinky_mcp": 102.6,
+                "pinky_pip": 108.4
+            },
+            "distances": {
+                "thumb_index": 0.244,
+                "thumb_middle": 0.076,
+                "index_middle": 0.262,
+                "middle_ring": 0.045,
+                "ring_pinky": 0.036
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.184,
+            "index_to_index_dist": 0.034
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "Q": {
+        "letter": "Q",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 159.1,
+                "thumb_ip": 154.7,
+                "index_mcp": 139.2,
+                "index_pip": 158.0,
+                "middle_mcp": 103.2,
+                "middle_pip": 137.9,
+                "ring_mcp": 102.5,
+                "ring_pip": 142.2,
+                "pinky_mcp": 109.5,
+                "pinky_pip": 141.8
+            },
+            "distances": {
+                "thumb_index": 0.097,
+                "thumb_middle": 0.112,
+                "index_middle": 0.105,
+                "middle_ring": 0.055,
+                "ring_pinky": 0.038
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 143.4,
+                "thumb_ip": 152.5,
+                "index_mcp": 164.4,
+                "index_pip": 169.1,
+                "middle_mcp": 56.2,
+                "middle_pip": 140.5,
+                "ring_mcp": 45.9,
+                "ring_pip": 149.5,
+                "pinky_mcp": 57.0,
+                "pinky_pip": 151.7
+            },
+            "distances": {
+                "thumb_index": 0.128,
+                "thumb_middle": 0.092,
+                "index_middle": 0.177,
+                "middle_ring": 0.061,
+                "ring_pinky": 0.047
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.146,
+            "index_to_index_dist": 0.062
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "R": {
+        "letter": "R",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is bent/tucked, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight). Second hand fingers: thumb is extended, index is extended (straight), middle is curled (folded into palm), ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 150.3,
+                "thumb_ip": 141.2,
+                "index_mcp": 173.8,
+                "index_pip": 175.8,
+                "middle_mcp": 175.0,
+                "middle_pip": 176.8,
+                "ring_mcp": 174.5,
+                "ring_pip": 176.5,
+                "pinky_mcp": 174.2,
+                "pinky_pip": 175.7
+            },
+            "distances": {
+                "thumb_index": 0.182,
+                "thumb_middle": 0.234,
+                "index_middle": 0.067,
+                "middle_ring": 0.051,
+                "ring_pinky": 0.08
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 150.4,
+                "thumb_ip": 156.4,
+                "index_mcp": 170.4,
+                "index_pip": 171.2,
+                "middle_mcp": 82.4,
+                "middle_pip": 121.7,
+                "ring_mcp": 73.9,
+                "ring_pip": 127.8,
+                "pinky_mcp": 72.2,
+                "pinky_pip": 135.3
+            },
+            "distances": {
+                "thumb_index": 0.179,
+                "thumb_middle": 0.089,
+                "index_middle": 0.212,
+                "middle_ring": 0.054,
+                "ring_pinky": 0.047
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "curled (folded into palm)",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.414,
+            "index_to_index_dist": 0.268
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "S": {
+        "letter": "S",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is curled (folded into palm), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is extended (straight). Thumb tip and index fingertip are pinched/touching closely. Second hand fingers: thumb is bent/tucked, index is slightly curved / half-bent, middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is extended (straight).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 144.9,
+                "thumb_ip": 145.8,
+                "index_mcp": 71.2,
+                "index_pip": 138.4,
+                "middle_mcp": 72.3,
+                "middle_pip": 139.5,
+                "ring_mcp": 69.7,
+                "ring_pip": 143.1,
+                "pinky_mcp": 168.1,
+                "pinky_pip": 171.5
+            },
+            "distances": {
+                "thumb_index": 0.066,
+                "thumb_middle": 0.078,
+                "index_middle": 0.052,
+                "middle_ring": 0.046,
+                "ring_pinky": 0.2
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "curled (folded into palm)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 143.7,
+                "thumb_ip": 135.2,
+                "index_mcp": 67.4,
+                "index_pip": 145.2,
+                "middle_mcp": 69.7,
+                "middle_pip": 147.4,
+                "ring_mcp": 64.8,
+                "ring_pip": 148.5,
+                "pinky_mcp": 167.3,
+                "pinky_pip": 171.5
+            },
+            "distances": {
+                "thumb_index": 0.069,
+                "thumb_middle": 0.072,
+                "index_middle": 0.053,
+                "middle_ring": 0.044,
+                "ring_pinky": 0.199
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "slightly curved / half-bent",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "extended (straight)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.287,
+            "index_to_index_dist": 0.317
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "T": {
+        "letter": "T",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is bent/tucked, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 160.7,
+                "thumb_ip": 145.0,
+                "index_mcp": 173.7,
+                "index_pip": 173.1,
+                "middle_mcp": 98.5,
+                "middle_pip": 126.5,
+                "ring_mcp": 94.0,
+                "ring_pip": 119.4,
+                "pinky_mcp": 100.8,
+                "pinky_pip": 115.8
+            },
+            "distances": {
+                "thumb_index": 0.216,
+                "thumb_middle": 0.06,
+                "index_middle": 0.242,
+                "middle_ring": 0.052,
+                "ring_pinky": 0.033
+            },
+            "finger_states": {
+                "thumb": "bent/tucked",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 166.8,
+                "thumb_ip": 159.5,
+                "index_mcp": 175.5,
+                "index_pip": 176.6,
+                "middle_mcp": 91.5,
+                "middle_pip": 130.7,
+                "ring_mcp": 85.2,
+                "ring_pip": 121.4,
+                "pinky_mcp": 92.5,
+                "pinky_pip": 114.2
+            },
+            "distances": {
+                "thumb_index": 0.238,
+                "thumb_middle": 0.076,
+                "index_middle": 0.264,
+                "middle_ring": 0.05,
+                "ring_pinky": 0.036
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.148,
+            "index_to_index_dist": 0.09
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "U": {
+        "letter": "U",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 170.9,
+                "thumb_ip": 174.5,
+                "index_mcp": 153.8,
+                "index_pip": 168.0,
+                "middle_mcp": 104.3,
+                "middle_pip": 133.7,
+                "ring_mcp": 97.9,
+                "ring_pip": 134.2,
+                "pinky_mcp": 106.5,
+                "pinky_pip": 133.0
+            },
+            "distances": {
+                "thumb_index": 0.22,
+                "thumb_middle": 0.219,
+                "index_middle": 0.232,
+                "middle_ring": 0.07,
+                "ring_pinky": 0.05
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "V": {
+        "letter": "V",
+        "status": "verified",
+        "uses_two_hands": false,
+        "description": "Uses one hand. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 143.6,
+                "thumb_ip": 157.3,
+                "index_mcp": 176.6,
+                "index_pip": 175.5,
+                "middle_mcp": 176.1,
+                "middle_pip": 174.2,
+                "ring_mcp": 53.0,
+                "ring_pip": 159.5,
+                "pinky_mcp": 60.6,
+                "pinky_pip": 159.7
+            },
+            "distances": {
+                "thumb_index": 0.313,
+                "thumb_middle": 0.295,
+                "index_middle": 0.189,
+                "middle_ring": 0.348,
+                "ring_pinky": 0.053
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": null,
+        "inter_hand": null,
+        "practice_tip": "Ensure only one hand is clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "W": {
+        "letter": "W",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight). Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 157.6,
+                "thumb_ip": 159.5,
+                "index_mcp": 175.0,
+                "index_pip": 176.1,
+                "middle_mcp": 176.3,
+                "middle_pip": 177.0,
+                "ring_mcp": 176.7,
+                "ring_pip": 176.1,
+                "pinky_mcp": 174.3,
+                "pinky_pip": 174.3
+            },
+            "distances": {
+                "thumb_index": 0.166,
+                "thumb_middle": 0.207,
+                "index_middle": 0.11,
+                "middle_ring": 0.137,
+                "ring_pinky": 0.082
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 153.8,
+                "thumb_ip": 158.8,
+                "index_mcp": 176.9,
+                "index_pip": 175.9,
+                "middle_mcp": 176.0,
+                "middle_pip": 176.7,
+                "ring_mcp": 174.3,
+                "ring_pip": 175.9,
+                "pinky_mcp": 172.1,
+                "pinky_pip": 174.8
+            },
+            "distances": {
+                "thumb_index": 0.173,
+                "thumb_middle": 0.201,
+                "index_middle": 0.102,
+                "middle_ring": 0.115,
+                "ring_pinky": 0.111
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.114,
+            "index_to_index_dist": 0.177
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "X": {
+        "letter": "X",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is curled (folded into palm), and pinky is slightly curved / half-bent. Second hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is curled (folded into palm), and pinky is curled (folded into palm).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 153.0,
+                "thumb_ip": 154.3,
+                "index_mcp": 174.4,
+                "index_pip": 173.7,
+                "middle_mcp": 104.7,
+                "middle_pip": 125.0,
+                "ring_mcp": 92.3,
+                "ring_pip": 117.0,
+                "pinky_mcp": 99.6,
+                "pinky_pip": 118.4
+            },
+            "distances": {
+                "thumb_index": 0.266,
+                "thumb_middle": 0.066,
+                "index_middle": 0.277,
+                "middle_ring": 0.058,
+                "ring_pinky": 0.038
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "curled (folded into palm)",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 151.0,
+                "thumb_ip": 154.9,
+                "index_mcp": 171.1,
+                "index_pip": 172.4,
+                "middle_mcp": 99.4,
+                "middle_pip": 130.1,
+                "ring_mcp": 84.6,
+                "ring_pip": 113.4,
+                "pinky_mcp": 89.5,
+                "pinky_pip": 111.3
+            },
+            "distances": {
+                "thumb_index": 0.266,
+                "thumb_middle": 0.066,
+                "index_middle": 0.284,
+                "middle_ring": 0.061,
+                "ring_pinky": 0.043
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.103,
+            "index_to_index_dist": 0.123
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "Y": {
+        "letter": "Y",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is curled (folded into palm), and pinky is curled (folded into palm). Second hand fingers: thumb is extended, index is extended (straight), middle is slightly curved / half-bent, ring is slightly curved / half-bent, and pinky is slightly curved / half-bent.",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 160.6,
+                "thumb_ip": 156.7,
+                "index_mcp": 174.1,
+                "index_pip": 173.7,
+                "middle_mcp": 96.5,
+                "middle_pip": 125.2,
+                "ring_mcp": 90.9,
+                "ring_pip": 114.8,
+                "pinky_mcp": 94.4,
+                "pinky_pip": 113.6
+            },
+            "distances": {
+                "thumb_index": 0.281,
+                "thumb_middle": 0.118,
+                "index_middle": 0.3,
+                "middle_ring": 0.059,
+                "ring_pinky": 0.047
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "curled (folded into palm)",
+                "pinky": "curled (folded into palm)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 167.8,
+                "thumb_ip": 171.3,
+                "index_mcp": 171.5,
+                "index_pip": 173.4,
+                "middle_mcp": 103.5,
+                "middle_pip": 127.6,
+                "ring_mcp": 108.2,
+                "ring_pip": 112.8,
+                "pinky_mcp": 115.5,
+                "pinky_pip": 108.1
+            },
+            "distances": {
+                "thumb_index": 0.234,
+                "thumb_middle": 0.198,
+                "index_middle": 0.336,
+                "middle_ring": 0.055,
+                "ring_pinky": 0.04
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "slightly curved / half-bent",
+                "ring": "slightly curved / half-bent",
+                "pinky": "slightly curved / half-bent"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.378,
+            "index_to_index_dist": 0.304
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    },
+    "Z": {
+        "letter": "Z",
+        "status": "verified",
+        "uses_two_hands": true,
+        "description": "Uses both hands. Primary hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight). Second hand fingers: thumb is extended, index is extended (straight), middle is extended (straight), ring is extended (straight), and pinky is extended (straight).",
+        "primary_hand": {
+            "angles": {
+                "thumb_mcp": 168.2,
+                "thumb_ip": 174.0,
+                "index_mcp": 171.9,
+                "index_pip": 172.7,
+                "middle_mcp": 171.2,
+                "middle_pip": 171.7,
+                "ring_mcp": 171.2,
+                "ring_pip": 170.6,
+                "pinky_mcp": 171.7,
+                "pinky_pip": 174.2
+            },
+            "distances": {
+                "thumb_index": 0.175,
+                "thumb_middle": 0.21,
+                "index_middle": 0.035,
+                "middle_ring": 0.029,
+                "ring_pinky": 0.064
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "secondary_hand": {
+            "angles": {
+                "thumb_mcp": 169.0,
+                "thumb_ip": 173.0,
+                "index_mcp": 172.1,
+                "index_pip": 167.0,
+                "middle_mcp": 169.3,
+                "middle_pip": 167.5,
+                "ring_mcp": 168.2,
+                "ring_pip": 165.2,
+                "pinky_mcp": 169.1,
+                "pinky_pip": 166.8
+            },
+            "distances": {
+                "thumb_index": 0.122,
+                "thumb_middle": 0.143,
+                "index_middle": 0.027,
+                "middle_ring": 0.025,
+                "ring_pinky": 0.053
+            },
+            "finger_states": {
+                "thumb": "extended",
+                "index": "extended (straight)",
+                "middle": "extended (straight)",
+                "ring": "extended (straight)",
+                "pinky": "extended (straight)"
+            }
+        },
+        "inter_hand": {
+            "thumb_to_thumb_dist": 0.11,
+            "index_to_index_dist": 0.227
+        },
+        "practice_tip": "Ensure both hands are clearly visible and match the finger extension states with the reference image.",
+        "source": "SignBridge Verified Dataset Biomechanical Archetype"
+    }
+}

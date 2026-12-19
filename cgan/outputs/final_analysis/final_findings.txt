@@ -1,0 +1,10 @@
+FINAL cGAN EXPERIMENT ANALYSIS
+============================================================
+
+1. No-BN produces greater average landmark diversity.
+2. Original BN has higher overall SVM recognition accuracy.
+3. No-BN has a lower average coordinate mean difference.
+4. No-BN has a lower average coordinate standard deviation difference.
+5. Original BN performs better on 6 letters.
+6. No-BN performs better on 6 letters.
+7. Neither model should be considered a validated ISL sign generator without further evaluation and expert validation.

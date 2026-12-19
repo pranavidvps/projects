@@ -1,0 +1,15 @@
+﻿# Large datasets (over GitHub's 100 MB limit - keep in Google Drive)
+data/*.csv
+
+# Secrets & API keys
+.env
+
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Local temporary backups
+backup_working_abcd/

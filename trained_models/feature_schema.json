@@ -1,0 +1,7 @@
+{
+    "feature_mode": "engineered_168",
+    "num_features": 168,
+    "best_model": "SVM",
+    "validation_accuracy": 0.9982959758815048,
+    "test_accuracy": 0.9982959758815048
+}
