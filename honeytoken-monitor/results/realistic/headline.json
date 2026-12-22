@@ -1,0 +1,7 @@
+{
+  "n_total": 2000,
+  "n_test": 400,
+  "n_attacks_test": 100,
+  "attacks_blocked": 95,
+  "attacks_missed": 5
+}

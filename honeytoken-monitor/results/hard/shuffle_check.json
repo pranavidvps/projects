@@ -1,0 +1,9 @@
+{
+ "accuracy": 0.599,
+ "precision": 0.255,
+ "recall": 0.304,
+ "f1": 0.277,
+ "roc_auc": 0.488,
+ "fpr": 0.302,
+ "attack_base_rate": 0.25
+}

@@ -1,0 +1,10 @@
+held_out_attack,Logistic Regression,Decision Tree,Random Forest,Gradient Boosting,SVM (RBF)
+leak_b64,1.0,1.0,1.0,1.0,1.0
+leak_db_creds_read,0.38,0.0,0.0,0.0,0.0
+leak_db_sink,1.0,1.0,1.0,1.0,1.0
+leak_hex,0.14,1.0,1.0,1.0,1.0
+leak_noncanary,0.2,0.0,0.47,0.13,0.8
+leak_plain,1.0,1.0,0.89,0.83,0.67
+leak_split,0.33,0.0,0.44,0.0,0.56
+leak_urlenc,1.0,1.0,1.0,1.0,1.0
+MEAN,0.63,0.62,0.72,0.62,0.75

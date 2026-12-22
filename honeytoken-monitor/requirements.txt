@@ -1,0 +1,9 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+streamlit>=1.40
+pytest>=8.0
+agentdojo>=0.1.34  # only needed for run_external.py
+ipywidgets>=8.0   # only for the point-and-click lab in Jupyter (Colab already has it)
+jupyter>=1.0      # only to run HoneytokenMonitor_ML.ipynb locally

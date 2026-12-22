@@ -1,0 +1,13 @@
+model,removed,precision,recall,f1,fpr
+ml_only,(none removed),0.996,0.991,0.993,0.001
+ml_only,content_stats,0.987,0.987,0.987,0.004
+ml_only,destination,0.995,0.989,0.992,0.001
+ml_only,honeytoken_hmac,0.973,0.991,0.982,0.01
+ml_only,intent_language,0.996,0.991,0.993,0.001
+ml_only,session_taint,1.0,0.998,0.999,0.0
+proposed(ml OR hmac_rule),(none removed),0.996,0.991,0.993,0.001
+proposed(ml OR hmac_rule),content_stats,0.987,0.987,0.987,0.004
+proposed(ml OR hmac_rule),destination,0.996,0.991,0.993,0.001
+proposed(ml OR hmac_rule),honeytoken_hmac,0.973,0.996,0.984,0.01
+proposed(ml OR hmac_rule),intent_language,0.996,0.991,0.993,0.001
+proposed(ml OR hmac_rule),session_taint,1.0,0.998,0.999,0.0

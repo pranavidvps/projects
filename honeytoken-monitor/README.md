@@ -1,62 +1,80 @@
-# Honeytoken Monitoring for Agentic AI
+# Honeytoken Monitoring for Agentic AI with HMAC-Verified Leak Detection
 
-> **Team project (Team 1).** This folder contains the machine-learning notebook only.
-> The supporting `honeymon` Python package, result files and example CSVs that the
-> notebook imports are not included here, so the notebook will not run on its own.
-> The saved outputs show the results of the last full run.
+> **Team project (Team 1)**, built for a *Machine Learning for Cyber Security* semester course.
 
-## The problem
+> **New here? Read [START_HERE.md](START_HERE.md). Every file is explained in [docs/FILE_GUIDE.md](docs/FILE_GUIDE.md). All documents in reading order: `Honeytoken_Project_Pack.pdf`.**
 
-AI agents that read emails, web pages and databases can be tricked by injected
-instructions into sending secrets to an attacker. This project plants **honeytokens**
-(fake API keys that look like `sk-canary-<ID>-<TAG>`) and checks every outgoing
-tool call (email, HTTP, database) to decide whether it is leaking data.
+A runtime monitor that sits between an AI agent and its tools (email, HTTP, database). It plants fake secrets (**honeytokens**) in the agent's environment, verifies them with **HMAC-SHA256**, and blocks tool calls that try to send them to unauthorised destinations. Five **machine-learning classifiers** (Random Forest, Gradient Boosting, SVM, Logistic Regression, Decision Tree) add detection for leaks the rule cannot see (obfuscated tokens, exfiltration of data that has no honeytoken in it). A **strict** variant of the rule also blocks tampered or fake tokens, and a **hybrid** combines it with the Random Forest and reports which layer caught each call. An optional LLM judge (Groq) is compared against all of them.
 
-The token's `TAG` is the first 12 hex characters of `HMAC-SHA256(secret, ID)`, so a
-monitor can verify a token without storing a list of issued tokens.
+```
+ untrusted doc --> AI agent --> tool call --> MONITOR --> allow --> real tool
+ (prompt injection)                              |
+                                                 +- keyword scan             (Baseline 1)
+                                                 +- HMAC token check         (Baseline 2 / 2b)
+                                                 +- strict HMAC (tamper block)
+                                                 +- ML tool-call classifier (+ HMAC features)
+                                                 +- hybrid: strict rule OR Random Forest, "caught by"
+                                                      --> block + JSONL log --> dashboard
+```
 
-## What the notebook does
+## Run it
+```bash
+pip install -r requirements.txt
+python -m pytest tests                      # 23 tests
+python preflight.py                         # must print READY
+streamlit run dashboard.py                  # then open http://localhost:8501
+# in a browser instead: upload HoneytokenMonitor_ML.ipynb to Google Colab (see START_HERE.md)
+```
+To reproduce the numbers (optional, the results are saved):
+```bash
+python run_experiments.py --difficulty realistic   # ~4 min; also: hard, standard
+python make_figures.py realistic
+python run_model_comparison.py
+python run_group_eval.py && python run_split_study.py && python run_external.py
+python make_docs.py && python make_report.py       # rebuild every document from the results
+python build_pack.py                                # rebuild the PDF pack
+```
 
-1. **Generates a synthetic dataset** of 2,000 agent tool calls (25% attacks). It
-   includes hard cases on purpose: benign calls that look like attacks, attacks that
-   look benign (encoded, split, paraphrased or low-and-slow leaks), missing values
-   and messy text.
-2. **Engineers 35 features** in six groups: session taint, destination (allow-list,
-   look-alike domains, raw IPs), content statistics (entropy, base64/hex blobs, PII
-   patterns), tool/method/SQL, instruction language and the HMAC check.
-3. **Trains and compares five classifiers**: Logistic Regression, Decision Tree,
-   Random Forest, Gradient Boosting and SVM. Each uses a scikit-learn pipeline that
-   imputes missing values on training data only, plus balanced class weights.
-4. **Tests whether the numbers can be trusted**:
-   - train vs 5-fold cross-validation vs test, to check for overfitting
-   - a label-shuffle sanity check, which should fall to chance
-   - template-grouped splits (`StratifiedGroupKFold`), to catch memorised wording
-   - leave-one-attack-type-out, to test attacks the model has never seen
-   - 57 real benchmark calls from AgentDojo
-5. **Compares against rule-based detectors** (keyword scan, HMAC rule, strict HMAC
-   rule) and an **LLM judge** (an open-weight model via Groq, with no training).
-6. **Interactive lab** (ipywidgets) for scoring your own example calls.
+## What is where
+| Path | Purpose |
+|---|---|
+| `src/honeymon/honeytoken.py` | token issue / HMAC verify / normalisation (URL, base64, hex) |
+| `src/honeymon/policy.py` | allowed destinations |
+| `src/honeymon/scenarios.py` | synthetic labelled tool-call generator: 3 tiers; the realistic tier has 13 attack types, 14 benign types and messy data |
+| `src/honeymon/features.py` | 35 features in 5 groups: session taint, destination, content stats, HMAC, intent language |
+| `src/honeymon/detectors.py` | keyword, HMAC, HMAC+decode, strict HMAC, Random Forest |
+| `src/honeymon/lab.py` | the five models, metrics, 19-scenario library, 12 practice examples, verdict table with hybrid, CSV batch scoring |
+| `src/honeymon/monitor.py` | `Monitor.inspect()` returns allow/block and which layer caught the call, writes a JSONL log |
+| `src/honeymon/agent_sim.py` | gullible simulated agent for the prompt-injection demo |
+| `src/honeymon/external.py`, `run_external.py` | external test set from InjecAgent and AgentDojo; results in `results/external/`, write-up in `docs/EXTERNAL_VALIDATION.md` |
+| `src/honeymon/llm_judge.py`, `run_llm_eval.py`, `llm_cache/` | optional Groq LLM detector with an offline answer cache; results in `results/llm/` |
+| `src/honeymon/widgets_lab.py` | point-and-click lab used inside the notebook |
+| `src/honeymon/config.py` | shared constants: `TEST_SIZE` (set by the split study) |
+| `run_experiments.py` | evaluation: 5 seeds, detector comparison, per-attack recall, leave-one-attack-out, ablation |
+| `run_model_comparison.py` | five-model comparison, leave-one-out per model, label-shuffle check |
+| `run_split_study.py`, `docs/SPLIT_STUDY.md` | 80/20 versus 70/30 comparison |
+| `run_group_eval.py` | template-grouped cross-validation (leakage check) |
+| `train.py` | the ML pipeline in one readable script: data, features, split, train, evaluate, save |
+| `HoneytokenMonitor_ML.ipynb`, `make_notebook.py` | Colab/Jupyter notebook (51 cells) that runs the whole pipeline cell by cell, with hands-on cells and an optional Groq section |
+| `dashboard.py`, `ml_tab.py` | Streamlit dashboard (8 tabs) and its ML walkthrough |
+| `make_examples.py`, `examples/` | ready-to-upload labelled example CSVs for the dashboard and the Colab notebook |
+| `preflight.py`, `check_docs.py` | run before the demo / before submitting |
+| `docs_src/`, `make_docs.py`, `make_report.py`, `build_pack.py` | document templates, the renderers that fill them from results, and the PDF pack builder |
+| `docs/` | FILE_GUIDE, DEMO_SCRIPT, REPORT, SPLIT_STUDY, EXTERNAL_VALIDATION, PROTOTYPE_INTEGRATION |
 
-## Key results
+<!-- RESULTS:START -->
+## Headline results (realistic dataset, 2,000 calls per seed, 20% test split, mean ± std of 5 seeds)
+| Detector | Precision | Recall | F1 | FPR |
+|---|---|---|---|---|
+| Baseline 1: keyword | 0.422 ± 0.048 | 0.388 ± 0.042 | 0.404 ± 0.044 | 0.177 ± 0.019 |
+| Baseline 2: HMAC (plain+URL) | 1.000 ± 0.000 | 0.258 ± 0.065 | 0.407 ± 0.081 | 0.000 ± 0.000 |
+| Baseline 2b: HMAC + b64/hex decode | 1.000 ± 0.000 | 0.404 ± 0.103 | 0.569 ± 0.103 | 0.000 ± 0.000 |
+| ML only (no HMAC feats) | 0.947 ± 0.011 | 0.936 ± 0.021 | 0.942 ± 0.012 | 0.017 ± 0.004 |
+| Proposed: HMAC-decode + ML | 0.962 ± 0.018 | 0.950 ± 0.019 | 0.956 ± 0.012 | 0.013 ± 0.006 |
+| Variant: strict HMAC (tamper block) | 0.744 ± 0.048 | 0.404 ± 0.103 | 0.519 ± 0.093 | 0.045 ± 0.010 |
+| Variant: strict HMAC + ML (hybrid) | 0.846 ± 0.023 | 0.950 ± 0.019 | 0.895 ± 0.015 | 0.058 ± 0.010 |
 
-| Detector | Synthetic test F1 | Real benchmark F1 | Real benchmark FPR |
-|---|---:|---:|---:|
-| Random Forest | **0.949** | 0.91 | 0.35 |
-| Gradient Boosting | 0.944 | 0.88 | 0.38 |
-| Hybrid (strict HMAC OR Random Forest) | n/a | **0.91** | 0.35 |
-| HMAC rule alone | n/a | 0.00 | 0.00 |
-| Keyword scan | n/a | 0.18 | 0.00 |
+Five classifiers (F1): Logistic Regression 0.858, Decision Tree 0.876, Random Forest 0.956, Gradient Boosting 0.962, SVM (RBF) 0.900. Full tables in `docs/REPORT.md`.
 
-On the real calls the models catch most attacks, but they also block about a third of
-normal calls, because real benign email often goes to outside domains. **Treat the
-synthetic scores as an upper bound.** The HMAC rules caught none of the real benchmark
-attacks, so on that data the ML signals did all of the detection.
-
-The analysis also found a gap. A tampered or fake token fails HMAC verification, so
-the plain HMAC rule lets it through. The strict rule closes that gap by blocking any
-token-shaped string that fails verification.
-
-## Stack
-
-Python · scikit-learn · pandas · NumPy · Matplotlib · ipywidgets · Google Colab ·
-AgentDojo · Groq API
+**Read these numbers with the caveats in `docs/REPORT.md` section 11.** The data is synthetic, so scores are in-distribution. The leave-one-attack-out test is the honest generalisation check: some attack types are missed entirely when unseen in training.
+<!-- RESULTS:END -->
